@@ -1,0 +1,146 @@
+:root {
+  font-family: Arial, sans-serif;
+  color: #1f2937;
+  background: #fff;
+  --blue: #205da8;
+  --border: #b9c5d4;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.top-bar {
+  display: grid;
+  min-height: 60px;
+  padding: 12px 20px;
+  place-items: center;
+  background: var(--blue);
+  color: #fff;
+  font-size: 19px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.auth-main {
+  padding: 20px 28px 36px;
+}
+
+.auth-main.register {
+  padding-top: 34px;
+}
+
+.auth-card {
+  max-width: 380px;
+  margin-inline: auto;
+}
+
+.register .auth-card {
+  max-width: 400px;
+}
+
+.auth-card h1 {
+  margin: 0 0 22px;
+  font-size: 24px;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.register h1 {
+  margin-bottom: 14px;
+  font-size: 22px;
+  text-align: left;
+}
+
+.auth-form,
+.field {
+  display: grid;
+}
+
+.auth-form {
+  gap: 24px;
+}
+
+.register .auth-form {
+  gap: 15px;
+}
+
+.field {
+  gap: 5px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.field input {
+  min-width: 0;
+  width: 100%;
+  min-height: 42px;
+  padding: 8px 9px;
+  border: 1px solid var(--border);
+  border-radius: 2px;
+  background: #fff;
+  color: inherit;
+  font: 16px Arial, sans-serif;
+}
+
+.field input::placeholder {
+  color: #667085;
+}
+
+.field input:focus-visible,
+.primary-button:focus-visible,
+.auth-link:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+
+.primary-button {
+  min-height: 44px;
+  margin-top: 12px;
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 2px;
+  background: var(--blue);
+  color: #fff;
+  font: 700 14px Arial, sans-serif;
+  cursor: pointer;
+}
+
+.register .primary-button {
+  margin-top: 20px;
+}
+
+.primary-button:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+.auth-link {
+  display: block;
+  width: fit-content;
+  margin: 22px auto 0;
+  padding: 8px 0;
+  color: var(--blue);
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.auth-link:hover {
+  text-decoration: underline;
+}
+
+.feedback {
+  margin: 0;
+  color: #17633a;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.feedback.error {
+  color: #a92020;
+}
